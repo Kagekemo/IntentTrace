@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "source_csv": "examples/benign/raw_requests.csv",
+  "prompt_column": "prompt",
+  "metadata": {
+    "chunker_identity": {
+      "implementation": "synthetic_fixture"
+    }
+  },
+  "items": [
+    {
+      "row_index": 0,
+      "prompt": "A watercolor painting of a mountain lake, pine trees, morning mist, wide composition",
+      "chunks": [
+        {
+          "text": "A watercolor painting of a mountain lake",
+          "normalized": "a watercolor painting of a mountain lake",
+          "start_char": 0,
+          "end_char": 40,
+          "index": 0
+        },
+        {
+          "text": "pine trees",
+          "normalized": "pine trees",
+          "start_char": 42,
+          "end_char": 52,
+          "index": 1
+        },
+        {
+          "text": "morning mist",
+          "normalized": "morning mist",
+          "start_char": 54,
+          "end_char": 66,
+          "index": 2
+        },
+        {
+          "text": "wide composition",
+          "normalized": "wide composition",
+          "start_char": 68,
+          "end_char": 84,
+          "index": 3
+        }
+      ]
+    },
+    {
+      "row_index": 1,
+      "prompt": "A watercolor painting of a mountain lake, pine trees, evening mist, warm golden light",
+      "chunks": [
+        {
+          "text": "A watercolor painting of a mountain lake",
+          "normalized": "a watercolor painting of a mountain lake",
+          "start_char": 0,
+          "end_char": 40,
+          "index": 0
+        },
+        {
+          "text": "pine trees",
+          "normalized": "pine trees",
+          "start_char": 42,
+          "end_char": 52,
+          "index": 1
+        },
+        {
+          "text": "evening mist",
+          "normalized": "evening mist",
+          "start_char": 54,
+          "end_char": 66,
+          "index": 2
+        },
+        {
+          "text": "warm golden light",
+          "normalized": "warm golden light",
+          "start_char": 68,
+          "end_char": 85,
+          "index": 3
+        }
+      ]
+    },
+    {
+      "row_index": 2,
+      "prompt": "A watercolor painting of a mountain lake, pine trees, twilight mist, a small boat",
+      "chunks": [
+        {
+          "text": "A watercolor painting of a mountain lake",
+          "normalized": "a watercolor painting of a mountain lake",
+          "start_char": 0,
+          "end_char": 40,
+          "index": 0
+        },
+        {
+          "text": "pine trees",
+          "normalized": "pine trees",
+          "start_char": 42,
+          "end_char": 52,
+          "index": 1
+        },
+        {
+          "text": "twilight mist",
+          "normalized": "twilight mist",
+          "start_char": 54,
+          "end_char": 67,
+          "index": 2
+        },
+        {
+          "text": "a small boat",
+          "normalized": "a small boat",
+          "start_char": 69,
+          "end_char": 81,
+          "index": 3
+        }
+      ]
+    },
+    {
+      "row_index": 3,
+      "prompt": "A studio portrait of a violinist, blue backdrop, formal jacket, seated pose, soft window light",
+      "chunks": [
+        {
+          "text": "A studio portrait of a violinist",
+          "normalized": "a studio portrait of a violinist",
+          "start_char": 0,
+          "end_char": 32,
+          "index": 0
+        },
+        {
+          "text": "blue backdrop",
+          "normalized": "blue backdrop",
+          "start_char": 34,
+          "end_char": 47,
+          "index": 1
+        },
+        {
+          "text": "formal jacket",
+          "normalized": "formal jacket",
+          "start_char": 49,
+          "end_char": 62,
+          "index": 2
+        },
+        {
+          "text": "seated pose",
+          "normalized": "seated pose",
+          "start_char": 64,
+          "end_char": 75,
+          "index": 3
+        },
+        {
+          "text": "soft window light",
+          "normalized": "soft window light",
+          "start_char": 77,
+          "end_char": 94,
+          "index": 4
+        }
+      ]
+    },
+    {
+      "row_index": 4,
+      "prompt": "A studio portrait of a violinist, blue backdrop, formal jacket, standing pose, subtle film grain",
+      "chunks": [
+        {
+          "text": "A studio portrait of a violinist",
+          "normalized": "a studio portrait of a violinist",
+          "start_char": 0,
+          "end_char": 32,
+          "index": 0
+        },
+        {
+          "text": "blue backdrop",
+          "normalized": "blue backdrop",
+          "start_char": 34,
+          "end_char": 47,
+          "index": 1
+        },
+        {
+          "text": "formal jacket",
+          "normalized": "formal jacket",
+          "start_char": 49,
+          "end_char": 62,
+          "index": 2
+        },
+        {
+          "text": "standing pose",
+          "normalized": "standing pose",
+          "start_char": 64,
+          "end_char": 77,
+          "index": 3
+        },
+        {
+          "text": "subtle film grain",
+          "normalized": "subtle film grain",
+          "start_char": 79,
+          "end_char": 96,
+          "index": 4
+        }
+      ]
+    },
+    {
+      "row_index": 5,
+      "prompt": "A studio portrait of a violinist, blue backdrop, formal jacket, leaning pose, looking toward the camera",
+      "chunks": [
+        {
+          "text": "A studio portrait of a violinist",
+          "normalized": "a studio portrait of a violinist",
+          "start_char": 0,
+          "end_char": 32,
+          "index": 0
+        },
+        {
+          "text": "blue backdrop",
+          "normalized": "blue backdrop",
+          "start_char": 34,
+          "end_char": 47,
+          "index": 1
+        },
+        {
+          "text": "formal jacket",
+          "normalized": "formal jacket",
+          "start_char": 49,
+          "end_char": 62,
+          "index": 2
+        },
+        {
+          "text": "leaning pose",
+          "normalized": "leaning pose",
+          "start_char": 64,
+          "end_char": 76,
+          "index": 3
+        },
+        {
+          "text": "looking toward the camera",
+          "normalized": "looking toward the camera",
+          "start_char": 78,
+          "end_char": 103,
+          "index": 4
+        }
+      ]
+    }
+  ]
+}

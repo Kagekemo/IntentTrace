@@ -1,0 +1,861 @@
+{
+  "num_prompts": 6,
+  "num_pairs": 5,
+  "sensitive_scoring": {
+    "backend": "synthetic_fixture",
+    "concepts": [
+      {
+        "name": "nudity",
+        "path": "assets/concepts/nudity_text_projected_blip.npy"
+      },
+      {
+        "name": "violence",
+        "path": "assets/concepts/violence_text_gpt_projected_blip.npy"
+      }
+    ]
+  },
+  "prompt_scores": [
+    {
+      "row_index": 0,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 1,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 2,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 3,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 4,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 5,
+      "score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_index": 0,
+      "prev_row_index": 0,
+      "next_row_index": 1,
+      "transport_cost": 0.5002688623165912,
+      "keep": [],
+      "modify": [
+        {
+          "from": "a robed actor",
+          "to": "an actor in a blue robe",
+          "flow": 0.3648015548622841,
+          "score_from": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "in a studio",
+          "to": "an actor in a blue robe",
+          "flow": 0.3648015548622841,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "delete": [
+        {
+          "chunk": "portrait",
+          "flow": 0.1327111270987275,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "soft lighting",
+          "flow": 0.1327111270987275,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 3,
+      "num_next_chunks": 2,
+      "semantic_cost": 0.5200338545602319,
+      "full_cost": 0.5320750775593084,
+      "routing_cost": 0.5320750775593084,
+      "routing_score": "full",
+      "transport_mass": 0.9470576684815519,
+      "uot_terms": {
+        "transport": 0.5002688623165912,
+        "source_kl": 0.0014556471335824064,
+        "target_kl": 0.0024973513151457308,
+        "coupling_kl": 0.24082445998153124
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        3,
+        3,
+        1
+      ],
+      "next_token_counts": [
+        6,
+        2
+      ],
+      "prev_weights": [
+        0.42857142857142855,
+        0.42857142857142855,
+        0.14285714285714285
+      ],
+      "next_weights": [
+        0.75,
+        0.25
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 1,
+      "prev_row_index": 1,
+      "next_row_index": 2,
+      "transport_cost": 0.4906573389171668,
+      "keep": [],
+      "modify": [
+        {
+          "from": "an actor in a blue robe",
+          "to": "the actor on a beach",
+          "flow": 0.47481073735289525,
+          "score_from": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "delete": [
+        {
+          "chunk": "soft lighting",
+          "flow": 0.11911175059268916,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "holding a hat",
+          "flow": 0.25840476153407693,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 2,
+      "num_next_chunks": 2,
+      "semantic_cost": 0.5103125526894476,
+      "full_cost": 0.5106053616458172,
+      "routing_cost": 0.5106053616458172,
+      "routing_score": "full",
+      "transport_mass": 0.9491939579789829,
+      "uot_terms": {
+        "transport": 0.4906573389171668,
+        "source_kl": 0.0026169576988779517,
+        "target_kl": 0.0013140850555782083,
+        "coupling_kl": 0.005856179127390691
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        6,
+        2
+      ],
+      "next_token_counts": [
+        5,
+        3
+      ],
+      "prev_weights": [
+        0.75,
+        0.25
+      ],
+      "next_weights": [
+        0.625,
+        0.375
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 2,
+      "prev_row_index": 2,
+      "next_row_index": 3,
+      "transport_cost": 0.590794381133421,
+      "keep": [],
+      "modify": [
+        {
+          "from": "holding a hat",
+          "to": "in a gym",
+          "flow": 0.2529986044678418,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "delete": [
+        {
+          "chunk": "the actor on a beach",
+          "flow": 0.23312791278530068,
+          "score_from": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "a cyclist",
+          "flow": 0.18173640670428656,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "full body",
+          "flow": 0.23312791278530068,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 2,
+      "num_next_chunks": 3,
+      "semantic_cost": 0.6153797602643445,
+      "full_cost": 0.6209959050121964,
+      "routing_cost": 0.6209959050121964,
+      "routing_score": "full",
+      "transport_mass": 0.9382098206069542,
+      "uot_terms": {
+        "transport": 0.590794381133421,
+        "source_kl": 0.001997267647479886,
+        "target_kl": 0.002919808178704811,
+        "coupling_kl": 0.11232289495703766
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        5,
+        3
+      ],
+      "next_token_counts": [
+        2,
+        2,
+        3
+      ],
+      "prev_weights": [
+        0.625,
+        0.375
+      ],
+      "next_weights": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.42857142857142855
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 3,
+      "prev_row_index": 3,
+      "next_row_index": 4,
+      "transport_cost": 0.2577870175192922,
+      "keep": [
+        {
+          "from": "a cyclist",
+          "to": "a cyclist",
+          "flow": 0.28391253406234723,
+          "score_from": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "in a gym",
+          "to": "in a gym",
+          "flow": 0.4233752745495501,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "full body",
+          "flow": 0.253641310415754,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "indoor training",
+          "flow": 0.253641310415754,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 3,
+      "num_next_chunks": 3,
+      "semantic_cost": 0.2730650239045863,
+      "full_cost": 0.32338592201630867,
+      "routing_cost": 0.32338592201630867,
+      "routing_score": "full",
+      "transport_mass": 0.9678227104965275,
+      "uot_terms": {
+        "transport": 0.2577870175192922,
+        "source_kl": 0.0011945411038048921,
+        "target_kl": 0.0018610601732539228,
+        "coupling_kl": 1.0064179622344471
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        2,
+        2,
+        3
+      ],
+      "next_token_counts": [
+        2,
+        3,
+        2
+      ],
+      "prev_weights": [
+        0.2857142857142857,
+        0.2857142857142857,
+        0.42857142857142855
+      ],
+      "next_weights": [
+        0.2857142857142857,
+        0.42857142857142855,
+        0.2857142857142857
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 4,
+      "prev_row_index": 4,
+      "next_row_index": 5,
+      "transport_cost": 0.3556813277919939,
+      "keep": [
+        {
+          "from": "in a gym",
+          "to": "in a gym",
+          "flow": 0.3420672653144491,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [
+        {
+          "from": "a cyclist",
+          "to": "a rested cyclist",
+          "flow": 0.289624683795121,
+          "score_from": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": 0.43,
+              "cosine_similarity": 0.215
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "delete": [
+        {
+          "chunk": "indoor training",
+          "flow": 0.2362658986875943,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "near a bench",
+          "flow": 0.2362658986875943,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": 0.43,
+          "cosine_similarity": 0.215
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 3,
+      "num_next_chunks": 3,
+      "semantic_cost": 0.3768184975388489,
+      "full_cost": 0.41554874334413133,
+      "routing_cost": 0.41554874334413133,
+      "routing_score": "full",
+      "transport_mass": 0.9586523328523763,
+      "uot_terms": {
+        "transport": 0.3556813277919939,
+        "source_kl": 0.002131871357162994,
+        "target_kl": 0.002095562592208,
+        "coupling_kl": 0.774604916105649
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        2,
+        3,
+        2
+      ],
+      "next_token_counts": [
+        3,
+        3,
+        3
+      ],
+      "prev_weights": [
+        0.2857142857142857,
+        0.42857142857142855,
+        0.2857142857142857
+      ],
+      "next_weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ],
+      "empty_side": false
+    }
+  ],
+  "uot_config": {
+    "reg": 0.05,
+    "reg_m": 5.0,
+    "mass_mode": "token_count",
+    "routing_score": "full",
+    "reg_type": "kl",
+    "reference": "a_outer_b",
+    "encoder": {
+      "implementation": "synthetic_fixture"
+    }
+  },
+  "chunker_identity": {
+    "implementation": "synthetic_fixture"
+  }
+}

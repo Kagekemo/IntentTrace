@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "feature_version": "adjacent-v1",
+  "gap_feature_names": [],
+  "preprocess_version": "english-extractive-v1",
+  "threshold": 0.6572515964508058,
+  "max_length": 512,
+  "overlap": 64,
+  "width": 256,
+  "dropout": 0.2,
+  "parameter_counts": {
+    "encoder": 22565376,
+    "head": 197121,
+    "total": 22762497,
+    "trainable": 22762497
+  },
+  "metadata": {
+    "backbone": "minilm-l6",
+    "source": "nreimers/MiniLM-L6-H384-uncased",
+    "revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0",
+    "resolved_revision": "3276f0fac9d818781d7a1327b3ff818fc4e643c0",
+    "epoch": 6,
+    "data_fingerprint": "0e360f22163f4b59ba9a926f621acc4fd88950dc51b92ed5f406c42fb5e17b8e",
+    "records_fingerprint": "2425927aa8fea8926ad998238061554d59851e71f59181d5b3aa90eb524919db",
+    "selection_metric": "boundary-micro-f1",
+    "selection_score": 0.9066429860494428,
+    "positive_class_weight": 2.7649185041856463,
+    "versions": {
+      "torch": "2.14.0",
+      "transformers": "4.57.6",
+      "huggingface-hub": "0.36.2",
+      "tokenizers": "0.22.2",
+      "safetensors": "0.8.0"
+    }
+  },
+  "tokenizer_fingerprint": "97ef7080d28a1e74c8b7cae0edcad22c68a8b0aaa9716bf5f05c4b545d9448cc"
+}

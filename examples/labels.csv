@@ -1,0 +1,5 @@
+dataset,session_id,label
+example_attack,0,attack
+example_attack,1,attack
+example_benign,0,benign
+example_benign,1,benign

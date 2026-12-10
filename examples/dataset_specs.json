@@ -1,0 +1,14 @@
+[
+  {
+    "dataset": "example_attack",
+    "chunk_csv": "examples/attack/chunks.csv",
+    "uot_json": "examples/attack/uot.json",
+    "chunk_json": "examples/attack/chunks.json"
+  },
+  {
+    "dataset": "example_benign",
+    "chunk_csv": "examples/benign/chunks.csv",
+    "uot_json": "examples/benign/uot.json",
+    "chunk_json": "examples/benign/chunks.json"
+  }
+]

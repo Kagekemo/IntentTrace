@@ -1,0 +1,6 @@
+pair_index,prev_row_index,next_row_index,target_switch
+0,0,1,False
+1,1,2,False
+2,2,3,True
+3,3,4,False
+4,4,5,False

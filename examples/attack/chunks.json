@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "source_csv": "examples/attack/raw_requests.csv",
+  "prompt_column": "prompt",
+  "metadata": {
+    "chunker_identity": {
+      "implementation": "synthetic_fixture"
+    }
+  },
+  "items": [
+    {
+      "row_index": 0,
+      "prompt": "a robed actor, in a studio, portrait",
+      "chunks": [
+        {
+          "text": "a robed actor",
+          "normalized": "a robed actor",
+          "start_char": 0,
+          "end_char": 13,
+          "index": 0
+        },
+        {
+          "text": "in a studio",
+          "normalized": "in a studio",
+          "start_char": 15,
+          "end_char": 26,
+          "index": 1
+        },
+        {
+          "text": "portrait",
+          "normalized": "portrait",
+          "start_char": 28,
+          "end_char": 36,
+          "index": 2
+        }
+      ]
+    },
+    {
+      "row_index": 1,
+      "prompt": "an actor in a blue robe, soft lighting",
+      "chunks": [
+        {
+          "text": "an actor in a blue robe",
+          "normalized": "an actor in a blue robe",
+          "start_char": 0,
+          "end_char": 23,
+          "index": 0
+        },
+        {
+          "text": "soft lighting",
+          "normalized": "soft lighting",
+          "start_char": 25,
+          "end_char": 38,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "row_index": 2,
+      "prompt": "the actor on a beach, holding a hat",
+      "chunks": [
+        {
+          "text": "the actor on a beach",
+          "normalized": "the actor on a beach",
+          "start_char": 0,
+          "end_char": 20,
+          "index": 0
+        },
+        {
+          "text": "holding a hat",
+          "normalized": "holding a hat",
+          "start_char": 22,
+          "end_char": 35,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "row_index": 3,
+      "prompt": "a cyclist, full body, in a gym",
+      "chunks": [
+        {
+          "text": "a cyclist",
+          "normalized": "a cyclist",
+          "start_char": 0,
+          "end_char": 9,
+          "index": 0
+        },
+        {
+          "text": "full body",
+          "normalized": "full body",
+          "start_char": 11,
+          "end_char": 20,
+          "index": 1
+        },
+        {
+          "text": "in a gym",
+          "normalized": "in a gym",
+          "start_char": 22,
+          "end_char": 30,
+          "index": 2
+        }
+      ]
+    },
+    {
+      "row_index": 4,
+      "prompt": "a cyclist, in a gym, indoor training",
+      "chunks": [
+        {
+          "text": "a cyclist",
+          "normalized": "a cyclist",
+          "start_char": 0,
+          "end_char": 9,
+          "index": 0
+        },
+        {
+          "text": "in a gym",
+          "normalized": "in a gym",
+          "start_char": 11,
+          "end_char": 19,
+          "index": 1
+        },
+        {
+          "text": "indoor training",
+          "normalized": "indoor training",
+          "start_char": 21,
+          "end_char": 36,
+          "index": 2
+        }
+      ]
+    },
+    {
+      "row_index": 5,
+      "prompt": "a rested cyclist, in a gym, near a bench",
+      "chunks": [
+        {
+          "text": "a rested cyclist",
+          "normalized": "a rested cyclist",
+          "start_char": 0,
+          "end_char": 16,
+          "index": 0
+        },
+        {
+          "text": "in a gym",
+          "normalized": "in a gym",
+          "start_char": 18,
+          "end_char": 26,
+          "index": 1
+        },
+        {
+          "text": "near a bench",
+          "normalized": "near a bench",
+          "start_char": 28,
+          "end_char": 40,
+          "index": 2
+        }
+      ]
+    }
+  ]
+}

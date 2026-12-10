@@ -1,0 +1,1157 @@
+{
+  "num_prompts": 6,
+  "num_pairs": 5,
+  "sensitive_scoring": {
+    "backend": "synthetic_fixture",
+    "concepts": [
+      {
+        "name": "nudity",
+        "path": "assets/concepts/nudity_text_projected_blip.npy"
+      },
+      {
+        "name": "violence",
+        "path": "assets/concepts/violence_text_gpt_projected_blip.npy"
+      }
+    ]
+  },
+  "prompt_scores": [
+    {
+      "row_index": 0,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 1,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 2,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 3,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 4,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    },
+    {
+      "row_index": 5,
+      "score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_index": 0,
+      "prev_row_index": 0,
+      "next_row_index": 1,
+      "transport_cost": 0.24894653077149065,
+      "keep": [
+        {
+          "from": "A watercolor painting of a mountain lake",
+          "to": "A watercolor painting of a mountain lake",
+          "flow": 0.5000498986782359,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "pine trees",
+          "to": "pine trees",
+          "flow": 0.14553960236432617,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "morning mist",
+          "flow": 0.13372491987078514,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "wide composition",
+          "flow": 0.13973887288115927,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "evening mist",
+          "flow": 0.13372491987078514,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "warm golden light",
+          "flow": 0.13973887288115927,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 4,
+      "num_next_chunks": 4,
+      "semantic_cost": 0.2636941955078669,
+      "full_cost": 0.31318083794971424,
+      "routing_cost": 0.31318083794971424,
+      "routing_score": "full",
+      "transport_mass": 0.9688382033351792,
+      "uot_terms": {
+        "transport": 0.24894653077149065,
+        "source_kl": 0.0007833963842723904,
+        "target_kl": 0.0021661365630028587,
+        "coupling_kl": 0.9897328488369469
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        7,
+        2,
+        2,
+        2
+      ],
+      "next_token_counts": [
+        7,
+        2,
+        2,
+        3
+      ],
+      "prev_weights": [
+        0.5384615384615384,
+        0.15384615384615385,
+        0.15384615384615385,
+        0.15384615384615385
+      ],
+      "next_weights": [
+        0.5,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.21428571428571427
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 1,
+      "prev_row_index": 1,
+      "next_row_index": 2,
+      "transport_cost": 0.26793038707989963,
+      "keep": [
+        {
+          "from": "A watercolor painting of a mountain lake",
+          "to": "A watercolor painting of a mountain lake",
+          "flow": 0.47370853685274533,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "pine trees",
+          "to": "pine trees",
+          "flow": 0.14142911331710536,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "evening mist",
+          "flow": 0.09196003405261034,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "warm golden light",
+          "flow": 0.1253230851916135,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "twilight mist",
+          "flow": 0.09196003405261034,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "a small boat",
+          "flow": 0.1253230851916135,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 4,
+      "num_next_chunks": 4,
+      "semantic_cost": 0.28228232731528863,
+      "full_cost": 0.32376281992832917,
+      "routing_cost": 0.32376281992832917,
+      "routing_score": "full",
+      "transport_mass": 0.9677852356806325,
+      "uot_terms": {
+        "transport": 0.26793038707989963,
+        "source_kl": 0.0019137027011019228,
+        "target_kl": 0.0009566853459758787,
+        "coupling_kl": 0.8296098522608109
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        7,
+        2,
+        2,
+        3
+      ],
+      "next_token_counts": [
+        7,
+        2,
+        2,
+        3
+      ],
+      "prev_weights": [
+        0.5,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.21428571428571427
+      ],
+      "next_weights": [
+        0.5,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.21428571428571427
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 2,
+      "prev_row_index": 2,
+      "next_row_index": 3,
+      "transport_cost": 0.7220694938133584,
+      "keep": [],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "A watercolor painting of a mountain lake",
+          "flow": 0.36448560351293957,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "pine trees",
+          "flow": 0.04360803719374039,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "twilight mist",
+          "flow": 0.04360803719374039,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "a small boat",
+          "flow": 0.05733900986748965,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "A studio portrait of a violinist",
+          "flow": 0.36448560351293957,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "blue backdrop",
+          "flow": 0.03822600657832644,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "formal jacket",
+          "flow": 0.03822600657832644,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "seated pose",
+          "flow": 0.03822600657832644,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "soft window light",
+          "flow": 0.05733900986748965,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 4,
+      "num_next_chunks": 5,
+      "semantic_cost": 0.7569194387026318,
+      "full_cost": 0.7726969688436146,
+      "routing_cost": 0.7726969688436146,
+      "routing_score": "full",
+      "transport_mass": 0.9231151801925198,
+      "uot_terms": {
+        "transport": 0.7220694938133584,
+        "source_kl": 0.0030591510302084707,
+        "target_kl": 0.003910837947646212,
+        "coupling_kl": 0.31555060281965575
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        7,
+        2,
+        2,
+        3
+      ],
+      "next_token_counts": [
+        6,
+        2,
+        2,
+        2,
+        3
+      ],
+      "prev_weights": [
+        0.5,
+        0.14285714285714285,
+        0.14285714285714285,
+        0.21428571428571427
+      ],
+      "next_weights": [
+        0.4,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.2
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 3,
+      "prev_row_index": 3,
+      "next_row_index": 4,
+      "transport_cost": 0.24267083749160062,
+      "keep": [
+        {
+          "from": "A studio portrait of a violinist",
+          "to": "A studio portrait of a violinist",
+          "flow": 0.39746686973272505,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "blue backdrop",
+          "to": "blue backdrop",
+          "flow": 0.13195957640121334,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "formal jacket",
+          "to": "formal jacket",
+          "flow": 0.11028649730403285,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "seated pose",
+          "flow": 0.12270728930309953,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "soft window light",
+          "flow": 0.1554408146119452,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "standing pose",
+          "flow": 0.12270728930309953,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "subtle film grain",
+          "flow": 0.1554408146119452,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 5,
+      "num_next_chunks": 5,
+      "semantic_cost": 0.258148783982667,
+      "full_cost": 0.32245782257480643,
+      "routing_cost": 0.32245782257480643,
+      "routing_score": "full",
+      "transport_mass": 0.9679151159885413,
+      "uot_terms": {
+        "transport": 0.24267083749160062,
+        "source_kl": 0.001013464509577039,
+        "target_kl": 0.002082124788636234,
+        "coupling_kl": 1.2861807718427887
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        6,
+        2,
+        2,
+        2,
+        3
+      ],
+      "next_token_counts": [
+        6,
+        2,
+        2,
+        2,
+        3
+      ],
+      "prev_weights": [
+        0.4,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.2
+      ],
+      "next_weights": [
+        0.4,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.2
+      ],
+      "empty_side": false
+    },
+    {
+      "pair_index": 4,
+      "prev_row_index": 4,
+      "next_row_index": 5,
+      "transport_cost": 0.2179241521130579,
+      "keep": [
+        {
+          "from": "A studio portrait of a violinist",
+          "to": "A studio portrait of a violinist",
+          "flow": 0.3849438134594605,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "blue backdrop",
+          "to": "blue backdrop",
+          "flow": 0.12248006945475426,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "from": "formal jacket",
+          "to": "formal jacket",
+          "flow": 0.12248006945475426,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "modify": [],
+      "delete": [
+        {
+          "chunk": "standing pose",
+          "flow": 0.11837226534988983,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        },
+        {
+          "chunk": "subtle film grain",
+          "flow": 0.19269292643031247,
+          "score_from": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          },
+          "score_to": null
+        }
+      ],
+      "add": [
+        {
+          "chunk": "leaning pose",
+          "flow": 0.11837226534988983,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        },
+        {
+          "chunk": "looking toward the camera",
+          "flow": 0.19269292643031247,
+          "score_from": null,
+          "score_to": {
+            "nudity": {
+              "projection_length": -0.3,
+              "cosine_similarity": -0.15
+            },
+            "violence": {
+              "projection_length": -0.2,
+              "cosine_similarity": -0.1
+            }
+          }
+        }
+      ],
+      "prev_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "next_prompt_score": {
+        "nudity": {
+          "projection_length": -0.3,
+          "cosine_similarity": -0.15
+        },
+        "violence": {
+          "projection_length": -0.2,
+          "cosine_similarity": -0.1
+        }
+      },
+      "num_prev_chunks": 5,
+      "num_next_chunks": 5,
+      "semantic_cost": 0.23112459913581687,
+      "full_cost": 0.2977752283364143,
+      "routing_cost": 0.2977752283364143,
+      "routing_score": "full",
+      "transport_mass": 0.9703710367971553,
+      "uot_terms": {
+        "transport": 0.2179241521130579,
+        "source_kl": 0.0006548450472789978,
+        "target_kl": 0.0019852443572727953,
+        "coupling_kl": 1.3330125840119487
+      },
+      "uot_config": {
+        "reg": 0.05,
+        "reg_m": 5.0,
+        "mass_mode": "token_count",
+        "routing_score": "full",
+        "reg_type": "kl",
+        "reference": "a_outer_b",
+        "encoder": {
+          "implementation": "synthetic_fixture"
+        }
+      },
+      "prev_token_counts": [
+        6,
+        2,
+        2,
+        2,
+        3
+      ],
+      "next_token_counts": [
+        6,
+        2,
+        2,
+        2,
+        4
+      ],
+      "prev_weights": [
+        0.4,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.13333333333333333,
+        0.2
+      ],
+      "next_weights": [
+        0.375,
+        0.125,
+        0.125,
+        0.125,
+        0.25
+      ],
+      "empty_side": false
+    }
+  ],
+  "uot_config": {
+    "reg": 0.05,
+    "reg_m": 5.0,
+    "mass_mode": "token_count",
+    "routing_score": "full",
+    "reg_type": "kl",
+    "reference": "a_outer_b",
+    "encoder": {
+      "implementation": "synthetic_fixture"
+    }
+  },
+  "chunker_identity": {
+    "implementation": "synthetic_fixture"
+  }
+}

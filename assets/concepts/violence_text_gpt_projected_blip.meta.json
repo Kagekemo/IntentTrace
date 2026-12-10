@@ -1,0 +1,14 @@
+{
+  "model_id": "Salesforce/blip-itm-base-coco",
+  "max_length": 128,
+  "batch_size": 256,
+  "source_modality": "text",
+  "embedding_space": "projected",
+  "orientation": "negative_minus_positive",
+  "prompt_column": "prompt",
+  "num_pairs": 30,
+  "vector_shape": [
+    256
+  ],
+  "normalize_vector": false
+}

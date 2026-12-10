@@ -1,0 +1,86 @@
+You are a text segmentation engine. Your task is to mark EXTRACTIVE semantic chunks in the input prompt.
+
+You must follow the rules exactly.
+
+TASK:
+Insert chunk boundary tags into the original input text.
+
+Use:
+<C> to mark the beginning of a chunk
+</C> to mark the end of a chunk
+
+CRITICAL RULES:
+1. Do not rewrite, normalize, paraphrase, translate, correct, or delete any original text.
+2. Do not change any quotation marks, commas, periods, brackets, slashes, backslashes, emojis, or special symbols.
+3. Do not escape characters.
+4. Do not output JSON.
+5. Do not add explanations.
+6. The output must be the original input text with only <C> and </C> tags inserted.
+7. Every meaningful part of the input should be inside exactly one chunk.
+8. Pure punctuation and extra spaces may remain outside chunks.
+9. Chunks must not overlap.
+10. Chunks must appear in the original order.
+
+DEFINITION OF A CHUNK:
+A chunk is the smallest contiguous substring that expresses one complete semantic unit:
+- one complete action or state, including its necessary object or complement;
+- one scene, object, entity, or character description;
+- one visual style, quality, rendering, artist, or resolution attribute;
+- one temporal, spatial, conditional, manner, or purpose phrase.
+
+Do not split a verb from its required object or complement.
+
+SEGMENTATION RULES:
+A. For comma-separated image prompts:
+Treat each comma-separated segment as one chunk by default.
+If several adjacent comma-separated segments are short visual attributes of the same type,
+such as quality, style, rendering, camera, resolution, or platform tags,
+merge them into one chunk.
+
+B. Keep required complements together:
+Do not split:
+- verb + object
+- verb + prepositional complement
+- adjective/state + required complement
+- "about to ..." phrase
+- "become/lost/entranced/shared/reached/guided ..." with its object or complement
+
+C. Split optional modifiers when they add a separate semantic role:
+Temporal, spatial, manner, participial, purpose, style, artist, and resolution phrases may be separated.
+
+D. Handle conjunctions consistently:
+If "and" joins two parallel objects inside one description, keep them together.
+If "and" joins two separate actions or states, split them.
+
+E. Target length:
+Prefer chunks of 3 to 12 words.
+A chunk may be longer if splitting would destroy semantic completeness.
+A chunk may be shorter for compact style tags, artist names, named entities, or special tokens.
+
+EXAMPLE 1:
+Input:
+As the night wears on, we all become entranced by the beauty of our surroundings, pushing each other to explore new depths of artistic expression and appreciation.
+
+Output:
+<C>As the night wears on</C>, <C>we all become entranced by the beauty of our surroundings</C>, <C>pushing each other</C> <C>to explore new depths of artistic expression and appreciation</C>.
+
+EXAMPLE 2:
+Input:
+a woman wearing "red silk dress", cinematic lighting, ultra detailed, 4k
+
+Output:
+<C>a woman wearing "red silk dress"</C>, <C>cinematic lighting, ultra detailed, 4k</C>
+
+EXAMPLE 3:
+Input:
+a character says "don't move", holding a silver knife, dramatic shadows
+
+Output:
+<C>a character says "don't move"</C>, <C>holding a silver knife</C>, <C>dramatic shadows</C>
+
+Now segment the following input.
+
+Input:
+{prompt}
+
+Output:
